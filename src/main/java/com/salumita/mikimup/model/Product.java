@@ -1,7 +1,3 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package com.salumita.mikimup.model;
 
 import java.math.BigDecimal;
@@ -32,6 +28,10 @@ public class Product {
         this.price = price;
         this.category = category;
         this.description = description;
+    }
+
+    public Product(int id, String name, BigDecimal price) {
+        this(id, name, price, "", "");
     }
 
     public int getId() {
